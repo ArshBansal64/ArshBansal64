@@ -1,6 +1,6 @@
 # Hi there, I'm Arsh Bansal
 
-**Member of Technical Staff** at **Abridge**
+**Member of Technical Staff** at **Abridge**  
 Prev: **Software Engineer** at **Meta**, contracted through **TEKsystems**  
 **Application Security Intern (Full Stack / Security Automation)** - previously at **Nelnet**  
 **B.S. in Computer Science & Data Science** at the **University of Wisconsin–Madison**  
