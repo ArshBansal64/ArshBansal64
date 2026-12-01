@@ -1,6 +1,7 @@
 # Hi there, I'm Arsh Bansal
 
-**Software Engineer** at **Meta**, contracted through **TEKsystems**  
+**Member of Technical Staff** at **Abridge**
+Prev: **Software Engineer** at **Meta**, contracted through **TEKsystems**  
 **Application Security Intern (Full Stack / Security Automation)** - previously at **Nelnet**  
 **B.S. in Computer Science & Data Science** at the **University of Wisconsin–Madison**  
 
